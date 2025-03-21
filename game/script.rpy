@@ -9,33 +9,26 @@ label start:
 
     play music bgmusic
 
-    image elek = Transform("Elek_idle.png", zoom = 0.28)
+    image elek = Transform("Elek_idle.png", zoom = 0.27)
 
-    show elek at left with fade
-
-    # "There are historical figures that changed our lives..."
-
-    #"A profound frontier of rising technology..."
-
-    #"It is time to go on a journey..."
-
-    #"A journey to explore some historical figures that changed the 
-    #path for human evolution..."
-
-    #"And evolution of the Programming Languages and Computing."
+    show elek at left with fade:
+        linear 1.0 alpha 0.5
 
     'Elek Budny, A new member of the Metal Orchestra, was enrolled in Computer Science. 
     "Well, coding is fun", he initially thought. Yet that idea would constantly be challenged when he is to sit in front of the computer, reading documentations
     and figuring out how to code.'
+    'He needed inspirations... Something that is up close and personal.'
 
-    'He needed inspirations. Something that is up close and personal.'
-    
+    show elek at left:
+        linear 1.0 alpha 1
+
     gaydansk '"To jest złe, Where to even start? — No wait."'
-    gaydansk '"oczywiście! SADOVNITSA!"'
+    gaydansk '"Of course! SADOVNITSA!"'
 
+    show elek at left:
+        linear 1.0 alpha 0.5
     "Something up close and personal... Yes, Elek can just walk up to Sadovnitsa, asking her to give him a little ride through different universes. So why wouldn't he just take
     up the chance and..."
-
     "Look up the history of Programming Language, so that he could figure out how to do his future projects?"
 
     call first_computation

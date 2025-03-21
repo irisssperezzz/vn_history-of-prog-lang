@@ -20,7 +20,8 @@ label first_computation:
 
     "To show what an abacus can do."
 
-    scene greek_place
+    scene greek_place with fade
+
 
     show pythagoras_image at right with dissolve:
         ypos 1.67
