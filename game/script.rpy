@@ -36,6 +36,19 @@ label start:
     call first_computation
     call father_of_computer
     call first_programmer
+
+    scene black
+    with fade
+
+    pause 1.0  
+
+    show text "To Be Continued..." with dissolve
+
+    pause 2.0  
+
+    return  # Go back to the main menu 
+
+    #this part skipped in demo phase
     call birth_of_modern
     call today_landscape
 
