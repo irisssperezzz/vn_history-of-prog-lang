@@ -1,0 +1,29 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 26, in script call
+    call birth_of_modern
+SyntaxError: unexpected EOF while parsing (game/chapters/chapter4.rpy, line 7)
+
+-- Full Traceback ------------------------------------------------------------
+
+Full traceback:
+  File "game/script.rpy", line 26, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpyc", line 7, in script
+  File "C:\Users\Iris\Documents\_misc\renpy-8.3.4-sdk\renpy\ast.py", line 1492, in execute
+    renpy.store._return = renpy.python.py_eval(self.expression)
+  File "C:\Users\Iris\Documents\_misc\renpy-8.3.4-sdk\renpy\python.py", line 1213, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Iris\Documents\_misc\renpy-8.3.4-sdk\renpy\python.py", line 1150, in py_compile
+    raise e
+  File "C:\Users\Iris\Documents\_misc\renpy-8.3.4-sdk\renpy\python.py", line 1087, in py_compile
+    raise orig_e
+  File "C:\Users\Iris\Documents\_misc\renpy-8.3.4-sdk\renpy\python.py", line 1079, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (game/chapters/chapter4.rpy, line 7)
+
+Windows-10-10.0.26100 AMD64
+Ren'Py 8.3.6.25022803
+HistoryPL 1.0
+Fri Mar 21 13:10:25 2025

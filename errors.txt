@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/chapters/chapter1.rpy", line 43: expected 'simple_expression' not found.
+    show pythagoras_image at :
+                             ^
+
+Ren'Py Version: Ren'Py 8.3.6.25022803
+Thu Mar 20 15:24:51 2025
