@@ -4,12 +4,14 @@
 
 init:
     image black = Solid((0, 0, 0, 255))
+    image elek = Transform("Elek_idle.png", zoom = 0.27)
+    image elek_nervous = Transform("Elek_nervous.png", zoom = 0.27)
+    image elek_think = Transform("Elek_think.png", zoom = 0.27) 
+    image elek_happy = Transform("Elek_happy.png", zoom = 0.27)
 
 label start:
 
     play music bgmusic
-
-    image elek = Transform("Elek_idle.png", zoom = 0.27)
 
     show elek at left with fade:
         linear 1.0 alpha 0.5
@@ -22,8 +24,8 @@ label start:
     show elek at left:
         linear 1.0 alpha 1
 
-    gaydansk '"To jest złe, Where to even start? — No wait."'
-    gaydansk '"Of course! SADOVNITSA!"'
+    gdansk '"To jest złe, Where to even start? — No wait."'
+    gdansk '"Of course! SADOVNITSA!"'
 
     show elek at left:
         linear 1.0 alpha 0.5

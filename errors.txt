@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/chapters/chapter1.rpy", line 26: Line is indented, but the preceding show statement statement does not expect a block. Please check this line's indentation. You may have forgotten a colon (:).
-    ypos 1.67
-    ^
+File "game/chapters/chapter2.rpy", line 225: end of line expected.
+    hide elek_think:
+                   ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Fri Mar 21 21:56:12 2025
+Sat Mar 22 02:58:53 2025
