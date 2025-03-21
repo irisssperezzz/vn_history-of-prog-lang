@@ -1,5 +1,3 @@
-# History for the Abacus 
-
 image babylon_place = Transform("chapter1/babylon.png", zoom=2.0)
 image greek_place = Transform("chapter1/greek.png", zoom=3)
 

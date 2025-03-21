@@ -1,5 +1,3 @@
-# History for the Abacus 
-
 image analytical_eng = Transform("chapter2/analytical_engine.png", zoom=2.0)
 image jac_loom = Transform("chapter2/jacquardloom.png", zoom=2.0)
 

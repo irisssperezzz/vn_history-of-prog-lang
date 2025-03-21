@@ -1,5 +1,3 @@
-# History for the Abacus 
-
 image li = Transform("chapter3/library.png", zoom=1.0)
 
 image lovelace = Transform("chapter3/adalovelace.png", ypos=1.67)
