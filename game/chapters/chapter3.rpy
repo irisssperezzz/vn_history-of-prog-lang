@@ -6,7 +6,7 @@ label first_programmer:
 
     call transition_chap3
 
-    scene lib
+    scene li
 
     show lovelace at right
 
