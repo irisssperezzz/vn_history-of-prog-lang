@@ -289,8 +289,13 @@ screen navigation():
     vbox:
         style_prefix "navigation"
 
-        xpos gui.navigation_xpos
-        yalign 0.5
+        # for changing the navigation button location
+        if main_menu:
+            yalign 0.5
+            xalign 0.5
+        else:
+            xpos gui.navigation_xpos
+            yalign 0.5
 
         spacing gui.navigation_spacing
 
@@ -332,12 +337,17 @@ screen navigation():
 
 style navigation_button is gui_button
 style navigation_button_text is gui_button_text
+style navigation_button_text_def is gui_button_text
 
 style navigation_button:
     size_group "navigation"
     properties gui.button_properties("navigation_button")
 
 style navigation_button_text:
+    properties gui.text_properties("navigation_button")
+    xalign 0.5
+
+style navigation_button_text_def:
     properties gui.text_properties("navigation_button")
 
 
@@ -355,8 +365,8 @@ screen main_menu():
     add gui.main_menu_background
 
     ## This empty frame darkens the main menu.
-    frame:
-        style "main_menu_frame"
+    ## frame:
+    ##    style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
