@@ -9,3 +9,6 @@ define architecture = Character("John Von Nuemann")
 define grace_hop = Character("Grace Hopper")
 define python_guy = Character("Guido Van Rossum")
 define java_guy = Character("James Gosling")
+
+#OC: Elek Budny
+define gdansk = Character("Elek Budny")

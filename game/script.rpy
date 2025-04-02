@@ -4,25 +4,51 @@
 
 init:
     image black = Solid((0, 0, 0, 255))
+    image elek = Transform("Elek_idle.png", zoom = 0.27)
+    image elek_nervous = Transform("Elek_nervous.png", zoom = 0.27)
+    image elek_think = Transform("Elek_think.png", zoom = 0.27) 
+    image elek_happy = Transform("Elek_happy.png", zoom = 0.27)
 
 label start:
 
     play music bgmusic
 
-    "There are historical figures that changed our lives..."
+    show elek at left with fade:
+        linear 1.0 alpha 0.5
 
-    "A profound frontier of rising technology..."
+    'Elek Budny, A new member of the Metal Orchestra, was enrolled in Computer Science. 
+    "Well, coding is fun", he initially thought. Yet that idea would constantly be challenged when he is to sit in front of the computer, reading documentations
+    and figuring out how to code.'
+    'He needed inspirations... Something that is up close and personal.'
 
-    "It is time to go on a journey..."
+    show elek at left:
+        linear 1.0 alpha 1
 
-    "A journey to explore some historical figures that changed the 
-    path for human evolution..."
+    gdansk '"To jest złe, Where to even start? — No wait."'
+    gdansk '"Of course! SADOVNITSA!"'
 
-    "And evolution of the Programming Languages and Computing."
+    show elek at left:
+        linear 1.0 alpha 0.5
+    "Something up close and personal... Yes, Elek can just walk up to Sadovnitsa, asking her to give him a little ride through different universes. So why wouldn't he just take
+    up the chance and..."
+    "Look up the history of Programming Language, so that he could figure out how to do his future projects?"
 
     call first_computation
     call father_of_computer
     call first_programmer
+
+    scene black
+    with fade
+
+    pause 1.0  
+
+    show text "To Be Continued..." with dissolve
+
+    pause 2.0  
+
+    return  # Go back to the main menu 
+
+    #this part skipped in demo phase
     call birth_of_modern
     call today_landscape
 

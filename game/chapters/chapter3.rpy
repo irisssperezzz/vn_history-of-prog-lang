@@ -1,12 +1,12 @@
 image li = Transform("chapter3/library.png", zoom=1.0)
-
+image analytical_engine = Transform("chapter3/analytical_engine.png")
 image lovelace = Transform("chapter3/adalovelace.png", ypos=1.67)
 
 label first_programmer:
 
     call transition_chap3
 
-    scene lib
+    scene li
 
     show lovelace at right
 
@@ -18,7 +18,17 @@ label first_programmer:
 
     "I must inquire Charles Babbage"
 
-    scene analytical_eng
+    hide lovelace with fade
+
+    show elek_think:
+        xpos -0.3 ypos 0.125 # Start off-screen left
+        ease 2 xpos 0 alpha 1.0
+
+    gdansk "huh? Babbage?"
+    hide elek_think
+    hide li with fade 
+    
+    scene analytical_engine
 
     show lovelace at right
 
