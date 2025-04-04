@@ -1,113 +1,113 @@
 ATTRIBUTION
 
-Background Music: 'Journey Through Time 🏰 [medieval lofi]' from Lofi Girl
-Source: https://www.youtube.com/watch?v=WBnjO3zEwCM&ab_channel=LofiGirl
-Licensed under Standard YouTube License
+text Background Music: 'Journey Through Time 🏰 [medieval lofi]' from Lofi Girl
+text sourced from ttps://www.youtube.com/watch?v=WBnjO3zEwCM&ab_channel=LofiGirl
+text licensed under Standard Youtube License
 
-Image: 'Babylon' by Hamody al-iraqi
-Source: https://commons.wikimedia.org/wiki/File:Procession_Street_in_babylon.jpg
-Licensed under CC BY-SA 4.0
+text Image: 'Babylon' by Hamody al-iraqi
+text sourced from https://commons.wikimedia.org/wiki/File:Procession_Street_in_babylon.jpg
+text licensed under CC BY-SA 4.0
 
-Image: 'Greece' from Wallpaper Flare
-Source: https://www.wallpaperflare.com/athens-greece-ancient-historic-agora-architectural-column-wallpaper-apgin
-Licensed under Digital Millennium Copyright Act (DMCA)
+text Image: 'Greece' from Wallpaper Flare
+text sourced from https://www.wallpaperflare.com/athens-greece-ancient-historic-agora-architectural-column-wallpaper-apgin
+text operates under Digital Millennium Copyright Act (DMCA)
 
-Image: 'Pythagoras' by J. Augustus Knapp
-Source: https://commons.wikimedia.org/wiki/File:Pythagoras_knapp.jpg
-Licensed under Public Domain
+text Image: 'Pythagoras' by J. Augustus Knapp
+text sourced from https://commons.wikimedia.org/wiki/File:Pythagoras_knapp.jpg
+text licensed under Public Domain
 
-Image: 'Analytical Engine' from Charles Babbage page
-Source: https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine,_1834-1871._(9660574685).jpg
-Licensed under CC BY-SA 2.0
+text Image: 'Analytical Engine' from Charles Babbage page
+text sourced from https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine,_1834-1871._(9660574685).jpg
+text licensed under CC BY-SA 2.0
 
-Image: 'Charles Babbage' from Neha Kaushik
-Source: https://content.techgig.com/technology/remembering-the-contribution-of-computer-science-pioneers-part-2-charles-babbage/articleshow/82194481.cms
-Snippet from Tech Gig
+text Image: 'Charles Babbage' from Neha Kaushik
+text sourced from https://content.techgig.com/technology/remembering-the-contribution-of-computer-science-pioneers-part-2-charles-babbage/articleshow/82194481.cms
+text snippet from the Tech Gig
 
-Image: 'Jacquard Loom' by George Howe & Willian Lescaze
-Source: https://encyclopedia.design/2023/06/18/weaving-wonders-the-jacquard-looms-textile-revolution/
-Displayed from The Museum of Modern Art, New York (Scheme 4, First Variation) 1930
+text Image: 'Jacquard Loom' by George Howe & Willian Lescaze
+text sourced from https://encyclopedia.design/2023/06/18/weaving-wonders-the-jacquard-looms-textile-revolution/
+text displayed from The Museum of Modern Art, New York (Scheme 4, First Variation) 1930
 
-Image: 'Joseph Marie Jacquard'
-Source: https://artuk.org/discover/artworks/joseph-marie-jacquard-179747
-Permitted for non-commercial research or private study under the Copyright, Designs and Patents Act 1988
+text Image: 'Joseph Marie Jacquard'
+text sourced from https://artuk.org/discover/artworks/joseph-marie-jacquard-179747
+text permitted for non-commercial research or private study under the Copyright, Designs and Patents Act 1988
 
-Image: 'Ada Lovelace' from Alfred Edward Chalon
-Source: https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg
-Licensed under Public Domain
+text Image: 'Ada Lovelace' from Alfred Edward Chalon
+text sourced from https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg
+text licensed under Public Domain
 
-Image: 'Alan Turing' possibly by Arthur Reginald Chaffin
-Source: https://commons.wikimedia.org/wiki/File:Alan_Turing_at_age_16.jpg
-Licensed under Public Domain
+text Image: 'Alan Turing' possibly by Arthur Reginald Chaffin
+text sourced from https://commons.wikimedia.org/wiki/File:Alan_Turing_at_age_16.jpg
+text licensed under Public Domain
 
-Image: 'Bletchley Park' by DeFacto
-Source: https://commons.wikimedia.org/wiki/File:Alan_Turing_at_age_16.jpg
-Licensed under CC BY-SA 4.0
+text Image: 'Bletcley Park' by DeFacto
+text sourced from https://commons.wikimedia.org/wiki/File:Alan_Turing_at_age_16.jpg
+text licensed under CC BY-SA 4.0
 
-Image: 'Enigma Machine' by Peter Jeffery
-Source: https://commons.wikimedia.org/wiki/File:An_Enigma_Cipher_Machine_-_geograph.org.uk_-_6740732.jpg
-Licensed under CC BY-SA 2.0
+text Image: 'Enigma Machine' by Peter Jeffery
+text sourced from https://commons.wikimedia.org/wiki/File:An_Enigma_Cipher_Machine_-_geograph.org.uk_-_6740732.jpg
+text licensed under CC BY-SA 2.0
 
-Image: 'Grace Hopper' by James S. Davis
-Source: https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg
-Licensed under Public Domain
+text Image: 'Grace Hopper' by James S. Davis
+text sourced from https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg
+text licensed under Public Domain
 
-Image: 'IAS Machine' from Smithsonian Institution
-Source: https://commons.wikimedia.org/wiki/File:IAS_machine_at_Smithsonian.jpg
-Licensed under Public Domain
+text Image: 'IAS Machine' from Smithsonian Institution
+text sourced from https://commons.wikimedia.org/wiki/File:IAS_machine_at_Smithsonian.jpg
+text licensed under Public Domain
 
-Image: 'John Von Neumann' by unknown author
-Source: https://commons.wikimedia.org/wiki/File:Oppenheimer_%26_Neumann.jpg
-Licensed under Public Domain
+text Image; 'John Von Neumann' by unknown author
+text sourced from https://commons.wikimedia.org/wiki/File:Oppenheimer_%26_Neumann.jpg
+text licensed under Public Domain
 
-Image: 'Princeton University' by Mike Peel
-Source: https://commons.wikimedia.org/wiki/File:Peyton_Hall_At_Princeton_University_2024_056.jpg
-Licensed under CC BY-SA 4.0
+text Image: 'Princeton University' by Mike Peel
+text sourced from https://commons.wikimedia.org/wiki/File:Peyton_Hall_At_Princeton_University_2024_056.jpg
+text licensed under CC BY-SA 4.0
 
-Image: 'UNIVAC 1' from U.S. Census Bureau employees
-Source: https://commons.wikimedia.org/wiki/File:Univac_I_Census_dedication.jpg
-Licensed under Public Domain
+text Image: 'UNIVAC 1' from U.S. Census Bureau employees
+text sourced from https://commons.wikimedia.org/wiki/File:Univac_I_Census_dedication.jpg
+text licensed under Public Domain
 
-Image: 'Google Plex' by The Pancake of Heaven!
-Source: https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg
-Licensed under CC BY-SA 4.0
+text Image: 'Google Plex' by The Pancake of Heaven!
+text sourced from https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg
+text licensed under CC BY-SA 4.0
 
-Image: 'Guido Van Rossum' by Kushal Das
-Source: https://commons.wikimedia.org/wiki/File:Guido_van_Rossum_in_PyConUS24.jpg
-Licensed under CC BY-SA 4.0
+text Image: 'Guido Van Rossum' by Kushal Das
+text sourced from https://commons.wikimedia.org/wiki/File:Guido_van_Rossum_in_PyConUS24.jpg
+text licensed under CC BY-SA 4.0
 
-Image: 'James Gosling' by Eugene Zelenko
-Source: https://commons.wikimedia.org/wiki/File:James_Gosling_2008-1.jpg
-Licensed under CC BY-SA 4.0
+text Image: 'James Gosling' by Eugene Zelenko
+text sourced from https://commons.wikimedia.org/wiki/File:James_Gosling_2008-1.jpg
+text licensed under CC BY-SA 4.0
 
-Image: 'Java'
-Source: http://www.logoeps.com/java-eps-vector-logo/40925/
-Licensed under Fair Use
+text Image: 'Java'
+text sourced from http://www.logoeps.com/java-eps-vector-logo/40925/
+text licensed under Fair Use
 
-Image: 'Python'
-Source: www.python.org
-Licensed under GNU General Public License (GPL)
+text Image: 'Python'
+text sourced from www.python.org
+text licensed under GNU General Public License (GPL)
 
-Image: 'Sun Microsystems' from the story of Matthew Hughes
-Source: https://thenextweb.com/news/cloudflare-acquired-an-old-sun-microsystems-slogan-and-im-feeling-nostalgic
-Snippet from The Next Web (TNW)
+text Image: 'Sun Microsystems' from the story of Matthew Hughes
+text sourced from https://thenextweb.com/news/cloudflare-acquired-an-old-sun-microsystems-slogan-and-im-feeling-nostalgic
+text snippet from The Next Web (TNW)
 
-Image: 'Brendan Eich' from the Web Summit
-Source: https://commons.wikimedia.org/wiki/File:2021_-_PandaConf_SAM_7542_(51651249557).jpg
-Licensed under CC BY 2.0
+text Image: 'Brendan Eich' from the Web Summit
+text sourced from https://commons.wikimedia.org/wiki/File:2021_-_PandaConf_SAM_7542_(51651249557).jpg
+text licensed under CC BY 2.0
 
-Image: 'Javascript' by the Javascript Corp.
-Source: https://commons.wikimedia.org/wiki/File:Javascript_Logo.png
-Licensed under CC BY-SA 4.0
+text Image: 'Javascript' by the Javascript Corp.
+text sourced from https://commons.wikimedia.org/wiki/File:Javascript_Logo.png
+text licensed under CC BY-SA 4.0
 
-Image: 'Linus Torvalds' by Some Person at English Wikipedia
-Source: https://commons.wikimedia.org/wiki/File:Linus_Torvalds_flipped.jpg
-Licensed under CC BY-SA 3.0
+text Image: 'Linus Torvalds' by Some Person at English Wikipedia
+text sourced from https://commons.wikimedia.org/wiki/File:Linus_Torvalds_flipped.jpg
+text licensed under CC BY-SA 3.0
 
-Image: 'Git' by Jason Long
-Source: https://git-scm.com/downloads/logos
-Licensed under CC BY 3.0
+text Image: 'Git' by Jason Long
+text sourced from  https://git-scm.com/downloads/logos
+text licensed under CC BY 3.0
 
-Image: 'Tux (Linux Mascot)' by Larry Ewing & The GIMP
-Source: https://en.wikipedia.org/wiki/Tux_(mascot)#/media/File:Tux.svg
-Licensed under CC0
+text Image: 'Tux (Linux Mascot)' by Larry Ewing & The GIMP
+text sourced from https://en.wikipedia.org/wiki/Tux_(mascot)#/media/File:Tux.svg
+text licensed under CC0
