@@ -11,4 +11,8 @@ label today_landscape:
 
     "Dialogue here..."
 
+    call transition_chap6
+
+    "Dialogue here"
+
     return

@@ -91,3 +91,11 @@ label transition_chap5:
     scene black with dissolve
 
     return
+
+label transition_chap6:
+
+    scene black with dissolve
+    show text "2000s to Present\nWeb & Open Source Age" with Pause(1.5)
+    scene black with dissolve
+
+    return
