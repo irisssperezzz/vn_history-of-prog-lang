@@ -1,7 +1,6 @@
-image babylon_place = Transform("chapter1/babylon.png", zoom=2.0)
-image greek_place = Transform("chapter1/greek.png", zoom=3)
-
-image pythagoras_image = Transform("chapter1/pythagoras.png", xzoom=-1, ypos=1.67)
+image babylon_place = "chapter1/babylon.png"
+image greek_place = "chapter1/greece.png"
+image pythagoras_image = "chapter1/pythagoras.png"
 
 label first_computation:
 
@@ -24,9 +23,7 @@ label first_computation:
 
     scene greek_place with fade
 
-
-    show pythagoras_image at right with dissolve:
-        ypos 1.67
+    show pythagoras_image at right with dissolve
 
     c_squared_ab "Behold, this tool from Babylon!"
 
@@ -60,15 +57,13 @@ label first_computation:
 
     show elek_think with moveinleft
     show elek_think
+
     gdansk '"Calculate with sticks and stones... Primitive, yet intuitive in that timeline."'
 
     show elek_think:
         ease 7 xpos 1.2 alpha 0.0 
 
-    
     gdansk '"Mathematics, calculations... Additions, deductions. Guess that is how we do multiplications and divisions by doing a nested adds and minuses, czy to prawda?"'
-
-    
 
     $renpy.pause(7)
 
@@ -84,8 +79,7 @@ label question1:
 
         "Abacus":
             '"Abacus!" A man in the crowd yelled'
-            show pythagoras_image at center:
-                ypos 1.67
+            show pythagoras_image at center
             c_squared_ab "That's correct!"
             c_squared_ab "With the abacus, we can calculate the secrets of the universe more swiftly than ever before"
         "Stone Cutter":
