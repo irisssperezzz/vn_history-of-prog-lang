@@ -14,6 +14,8 @@ label birth_of_modern:
 ### TURING ROUTE (linear)
     scene bg_turing
 
+    "perhaps, the tear through time has become apparent, where "
+
     "Inside the Bletchley Park, we can visit a room where Alan Turing is working."
 
     "A machine that would break the vital encryption of ending the war."
