@@ -1,5 +1,2623 @@
-2025-04-04 14:06:45 UTC
+2025-04-04 16:07:04 UTC
 Windows-10-10.0.19045
 Ren'Py 8.3.7.25031702
 
 Early init took 0.08s
+Loading error handling took 0.05s
+Loading script took 0.33s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+
+File "game/script.rpy", line 30: Indentation mismatch.
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.44s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 11.08s
+Loading error handling took 0.02s
+Loading script took 0.19s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.06s
+Loading analysis data took 0.01s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.02s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.05s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.04s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.31s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.29s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 39, in script
+    show elek at left with fade:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1374, in execute
+    renpy.exports.with_statement(trans, paired=paired)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 257, in with_statement
+    return renpy.game.interface.do_with(trans, paired, clear=clear)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 1581, in do_with
+    return self.interact(trans_pause=True,
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  [Previous line repeated 2 more times]
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 22, in execute
+    screen knowledge_display():
+  File "game/script.rpy", line 22, in execute
+    screen knowledge_display():
+  File "game/script.rpy", line 30, in execute
+    if renpy.get_screen("knowledge_display"):
+  File "game/script.rpy", line 31, in execute
+    python:
+  File "game/script.rpy", line 32, in <module>
+    renpy.show("kp_text", what=Text("[KP]", size=70, color="#FFD700"), at=kp_animation)
+TypeError: show() got an unexpected keyword argument 'at'
+
+While running game code:
+  File "game/script.rpy", line 39, in script
+    show elek at left with fade:
+  File "game/script.rpy", line 22, in execute
+    screen knowledge_display():
+  File "game/script.rpy", line 22, in execute
+    screen knowledge_display():
+  File "game/script.rpy", line 30, in execute
+    if renpy.get_screen("knowledge_display"):
+  File "game/script.rpy", line 31, in execute
+    python:
+  File "game/script.rpy", line 32, in <module>
+    renpy.show("kp_text", what=Text("[KP]", size=70, color="#FFD700"), at=kp_animation)
+TypeError: show() got an unexpected keyword argument 'at'
+Resetting cache.
+Early init took 48.94s
+Loading error handling took 0.02s
+Loading script took 0.16s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.03s
+Loading analysis data took 0.01s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.05s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.32s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.02s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.33s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 134.19s
+Loading error handling took 0.02s
+Loading script took 0.15s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.03s
+Loading analysis data took 0.01s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.02s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.06s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.33s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.06s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.29s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 148.23s
+Loading error handling took 0.03s
+Loading script took 0.17s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.03s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.05s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.34s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.30s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 59, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpy", line 53, in script call
+    call question5
+  File "game/chapters/chapter4.rpy", line 95, in script call
+    call ponder
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1427, in execute
+    rv = renpy.game.context().call(label, return_site=self.next.name)
+  File "game/script.rpy", line 59, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpy", line 53, in script call
+    call question5
+  File "game/chapters/chapter4.rpy", line 95, in script call
+    call ponder
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\script.py", line 1103, in lookup
+    raise ScriptError("could not find label '%s'." % str(original))
+ScriptError: could not find label 'ponder'.
+
+While running game code:
+  File "game/script.rpy", line 59, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpy", line 53, in script call
+    call question5
+  File "game/chapters/chapter4.rpy", line 95, in script call
+    call ponder
+  File "game/script.rpy", line 59, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpy", line 53, in script call
+    call question5
+  File "game/chapters/chapter4.rpy", line 95, in script call
+    call ponder
+ScriptError: could not find label 'ponder'.
+Resetting cache.
+Early init took 176.32s
+Loading error handling took 0.02s
+Loading script took 0.16s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.01s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.33s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.06s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.31s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 59, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpy", line 53, in script call
+    call question5
+  File "game/chapters/chapter4.rpy", line 95, in script call
+    call ponder
+  File "game/chapters/chapter4.rpy", line 114, in script
+    jump recall
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1712, in execute
+    rv = renpy.game.script.lookup(target)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\script.py", line 1103, in lookup
+    raise ScriptError("could not find label '%s'." % str(original))
+ScriptError: could not find label 'recall'.
+
+While running game code:
+  File "game/script.rpy", line 59, in script call
+    call birth_of_modern
+  File "game/chapters/chapter4.rpy", line 53, in script call
+    call question5
+  File "game/chapters/chapter4.rpy", line 95, in script call
+    call ponder
+  File "game/chapters/chapter4.rpy", line 114, in script
+    jump recall
+ScriptError: could not find label 'recall'.
+Resetting cache.
+Early init took 221.44s
+Loading error handling took 0.03s
+Loading script took 0.20s
+Loading save slot metadata took 0.08s
+Loading persistent took 0.00s
+Running init code took 0.05s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.06s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.39s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.34s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s
+Resetting cache.
+Early init took 1358.87s
+Loading error handling took 0.03s
+Loading script took 0.33s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.09s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.41s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.50s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2102.19s
+Loading error handling took 0.02s
+Loading script took 0.22s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 19, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 24, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 21, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 19, in script
+    init python:
+  File "game/script.rpy", line 24, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 21, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.53s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2109.79s
+Loading error handling took 0.02s
+Loading script took 0.15s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 19, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 24, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 21, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 19, in script
+    init python:
+  File "game/script.rpy", line 24, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 21, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.45s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2149.30s
+Loading error handling took 0.02s
+Loading script took 0.16s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.44s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2176.65s
+Loading error handling took 0.02s
+Loading script took 0.16s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.49s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2202.95s
+Loading error handling took 0.02s
+Loading script took 0.12s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.44s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2205.97s
+Loading error handling took 0.02s
+Loading script took 0.12s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.46s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2207.89s
+Loading error handling took 0.02s
+Loading script took 0.12s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.43s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2212.65s
+Loading error handling took 0.05s
+Loading script took 0.21s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.54s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2214.81s
+Loading error handling took 0.02s
+Loading script took 0.12s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.45s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2240.68s
+Loading error handling took 0.02s
+Loading script took 0.26s
+Loading save slot metadata took 0.06s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'game/credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.57s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2292.38s
+Loading error handling took 0.02s
+Loading script took 0.16s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("../game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '../game/credits.txt'
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 21, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with open("../game/credits.txt", "r", encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '../game/credits.txt'
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.44s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2400.06s
+Loading error handling took 0.02s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.05s
+Loading analysis data took 0.01s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.08s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.44s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.09s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.36s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 2414.21s
+Loading error handling took 0.03s
+Loading script took 0.19s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.06s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.32s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.30s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 95, in script call
+    call end_game
+  File "game/script.rpy", line 150, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 40, in execute
+    frame:
+  File "game/script.rpy", line 45, in execute
+    viewport:
+  File "game/script.rpy", line 52, in execute
+    vbox:
+  File "game/script.rpy", line 57, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 58, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2058, in __init__
+    raise Exception("Cannot display {0!r} as text.".format(i))
+Exception: Cannot display b'ATTRIBUTION' as text.
+
+While running game code:
+  File "game/script.rpy", line 95, in script call
+    call end_game
+  File "game/script.rpy", line 150, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 40, in execute
+    frame:
+  File "game/script.rpy", line 45, in execute
+    viewport:
+  File "game/script.rpy", line 52, in execute
+    vbox:
+  File "game/script.rpy", line 57, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 58, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+Exception: Cannot display b'ATTRIBUTION' as text.
+Resetting cache.
+Early init took 2525.90s
+Loading error handling took 0.02s
+Loading script took 0.13s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+Running init code took 0.05s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Dump and make backups took 0.05s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.33s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Interface start took 0.30s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 95, in script call
+    call end_game
+  File "game/script.rpy", line 150, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 40, in execute
+    frame:
+  File "game/script.rpy", line 45, in execute
+    viewport:
+  File "game/script.rpy", line 52, in execute
+    vbox:
+  File "game/script.rpy", line 57, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 58, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2058, in __init__
+    raise Exception("Cannot display {0!r} as text.".format(i))
+Exception: Cannot display b'' as text.
+
+While running game code:
+  File "game/script.rpy", line 95, in script call
+    call end_game
+  File "game/script.rpy", line 150, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 40, in execute
+    frame:
+  File "game/script.rpy", line 45, in execute
+    viewport:
+  File "game/script.rpy", line 52, in execute
+    vbox:
+  File "game/script.rpy", line 57, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 58, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+Exception: Cannot display b'' as text.
+Resetting cache.
+Early init took 2543.06s
+Loading error handling took 0.02s
+Loading script took 0.14s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.08s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.38s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Interface start took 0.39s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 95, in script call
+    call end_game
+  File "game/script.rpy", line 150, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 40, in execute
+    frame:
+  File "game/script.rpy", line 45, in execute
+    viewport:
+  File "game/script.rpy", line 52, in execute
+    vbox:
+  File "game/script.rpy", line 57, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 58, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2058, in __init__
+    raise Exception("Cannot display {0!r} as text.".format(i))
+Exception: Cannot display b'ATTRIBUTION' as text.
+
+While running game code:
+  File "game/script.rpy", line 95, in script call
+    call end_game
+  File "game/script.rpy", line 150, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 37, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 40, in execute
+    frame:
+  File "game/script.rpy", line 45, in execute
+    viewport:
+  File "game/script.rpy", line 52, in execute
+    vbox:
+  File "game/script.rpy", line 57, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 58, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+Exception: Cannot display b'ATTRIBUTION' as text.
+Resetting cache.
+Early init took 2714.80s
+Loading error handling took 0.02s
+Loading script took 0.22s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.37s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.35s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 2848.04s
+Loading error handling took 0.02s
+Loading script took 0.14s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+Running init code took 0.06s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.01s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.40s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Interface start took 0.35s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3026.60s
+Loading error handling took 0.02s
+Loading script took 0.14s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+Running init code took 0.03s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.06s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.34s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Interface start took 0.30s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3028.52s
+Loading error handling took 0.02s
+Loading script took 0.17s
+Loading save slot metadata took 0.05s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.06s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.32s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Interface start took 0.36s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3056.43s
+Loading error handling took 0.02s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Raw content of credits.txt: b"ATTRIBUTION\r\n\r\nBackground Music: 'Journey Through Time \xf0\x9f\x8f\xb0 [medieval lofi]' from Lofi Girl\r\nSource: https://www.youtube.com/watch?v=WBnjO3zEwCM&ab_channel=LofiGirl\r\nLicensed under Standard YouTube License\r\n\r\nImage: 'Babylon' by Hamody al-iraqi\r\nSource: https://commons.wikimedia.org/wiki/File:Procession_Street_in_babylon.jpg\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'Greece' from Wallpaper Flare\r\nSource: https://www.wallpaperflare.com/athens-greece-ancient-historic-agora-architectural-column-wallpaper-apgin\r\nLicensed under Digital Millennium Copyright Act (DMCA)\r\n\r\nImage: 'Pythagoras' by J. Augustus Knapp\r\nSource: https://commons.wikimedia.org/wiki/File:Pythagoras_knapp.jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'Analytical Engine' from Charles Babbage page\r\nSource: https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine,_1834-1871._(9660574685).jpg\r\nLicensed under CC BY-SA 2.0\r\n\r\nImage: 'Charles Babbage' from Neha Kaushik\r\nSource: https://content.techgig.com/technology/remembering-the-contribution-of-computer-science-pioneers-part-2-charles-babbage/articleshow/82194481.cms\r\nSnippet from Tech Gig\r\n\r\nImage: 'Jacquard Loom' by George Howe & Willian Lescaze\r\nSource: https://encyclopedia.design/2023/06/18/weaving-wonders-the-jacquard-looms-textile-revolution/\r\nDisplayed from The Museum of Modern Art, New York (Scheme 4, First Variation) 1930\r\n\r\nImage: 'Joseph Marie Jacquard'\r\nSource: https://artuk.org/discover/artworks/joseph-marie-jacquard-179747\r\nPermitted for non-commercial research or private study under the Copyright, Designs and Patents Act 1988\r\n\r\nImage: 'Ada Lovelace' from Alfred Edward Chalon\r\nSource: https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'Alan Turing' possibly by Arthur Reginald Chaffin\r\nSource: https://commons.wikimedia.org/wiki/File:Alan_Turing_at_age_16.jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'Bletchley Park' by DeFacto\r\nSource: https://commons.wikimedia.org/wiki/File:Alan_Turing_at_age_16.jpg\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'Enigma Machine' by Peter Jeffery\r\nSource: https://commons.wikimedia.org/wiki/File:An_Enigma_Cipher_Machine_-_geograph.org.uk_-_6740732.jpg\r\nLicensed under CC BY-SA 2.0\r\n\r\nImage: 'Grace Hopper' by James S. Davis\r\nSource: https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'IAS Machine' from Smithsonian Institution\r\nSource: https://commons.wikimedia.org/wiki/File:IAS_machine_at_Smithsonian.jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'John Von Neumann' by unknown author\r\nSource: https://commons.wikimedia.org/wiki/File:Oppenheimer_%26_Neumann.jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'Princeton University' by Mike Peel\r\nSource: https://commons.wikimedia.org/wiki/File:Peyton_Hall_At_Princeton_University_2024_056.jpg\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'UNIVAC 1' from U.S. Census Bureau employees\r\nSource: https://commons.wikimedia.org/wiki/File:Univac_I_Census_dedication.jpg\r\nLicensed under Public Domain\r\n\r\nImage: 'Google Plex' by The Pancake of Heaven!\r\nSource: https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'Guido Van Rossum' by Kushal Das\r\nSource: https://commons.wikimedia.org/wiki/File:Guido_van_Rossum_in_PyConUS24.jpg\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'James Gosling' by Eugene Zelenko\r\nSource: https://commons.wikimedia.org/wiki/File:James_Gosling_2008-1.jpg\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'Java'\r\nSource: http://www.logoeps.com/java-eps-vector-logo/40925/\r\nLicensed under Fair Use\r\n\r\nImage: 'Python'\r\nSource: www.python.org\r\nLicensed under GNU General Public License (GPL)\r\n\r\nImage: 'Sun Microsystems' from the story of Matthew Hughes\r\nSource: https://thenextweb.com/news/cloudflare-acquired-an-old-sun-microsystems-slogan-and-im-feeling-nostalgic\r\nSnippet from The Next Web (TNW)\r\n\r\nImage: 'Brendan Eich' from the Web Summit\r\nSource: https://commons.wikimedia.org/wiki/File:2021_-_PandaConf_SAM_7542_(51651249557).jpg\r\nLicensed under CC BY 2.0\r\n\r\nImage: 'Javascript' by the Javascript Corp.\r\nSource: https://commons.wikimedia.org/wiki/File:Javascript_Logo.png\r\nLicensed under CC BY-SA 4.0\r\n\r\nImage: 'Linus Torvalds' by Some Person at English Wikipedia\r\nSource: https://commons.wikimedia.org/wiki/File:Linus_Torvalds_flipped.jpg\r\nLicensed under CC BY-SA 3.0\r\n\r\nImage: 'Git' by Jason Long\r\nSource: https://git-scm.com/downloads/logos\r\nLicensed under CC BY 3.0\r\n\r\nImage: 'Tux (Linux Mascot)' by Larry Ewing & The GIMP\r\nSource: https://en.wikipedia.org/wiki/Tux_(mascot)#/media/File:Tux.svg\r\nLicensed under CC0\r\n"
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.06s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.34s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.30s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 97, in script call
+    call end_game
+  File "game/script.rpy", line 152, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 39, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 39, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 42, in execute
+    frame:
+  File "game/script.rpy", line 47, in execute
+    viewport:
+  File "game/script.rpy", line 54, in execute
+    vbox:
+  File "game/script.rpy", line 59, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 60, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 97, in script call
+    call end_game
+  File "game/script.rpy", line 152, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 39, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 39, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 42, in execute
+    frame:
+  File "game/script.rpy", line 47, in execute
+    viewport:
+  File "game/script.rpy", line 54, in execute
+    vbox:
+  File "game/script.rpy", line 59, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 60, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3113.26s
+Loading error handling took 0.03s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.14s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.39s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.03s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.50s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3136.53s
+Loading error handling took 0.02s
+Loading script took 0.20s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+
+Full traceback:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 834, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1187, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+  File "game/script.rpy", line 22, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with renpy.file("game/credits.txt") as f:
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\loaderexports.py", line 120, in file
+    return open_file(fn, encoding=encoding)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\loaderexports.py", line 99, in open_file
+    rv = renpy.loader.load(fn, directory=directory)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\loader.py", line 690, in load
+    raise IOError("Couldn't find file '%s'." % name)
+OSError: Couldn't find file 'game/credits.txt'.
+
+While running game code:
+  File "game/script.rpy", line 13, in script
+    init python:
+  File "game/script.rpy", line 22, in <module>
+    credits_text = load_credits()
+  File "game/script.rpy", line 18, in load_credits
+    with renpy.file("game/credits.txt") as f:
+OSError: Couldn't find file 'game/credits.txt'.
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Interface start took 0.50s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 3142.87s
+Loading error handling took 0.02s
+Loading script took 0.16s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.05s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.05s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.46s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.06s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.11s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.03s
+Running _start took 0.00s
+Interface start took 0.32s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3603.50s
+Loading error handling took 0.02s
+Loading script took 0.12s
+Loading save slot metadata took 0.04s
+Loading persistent took 0.00s
+Running init code took 0.03s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.35s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Save screen analysis took 0.00s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.00s
+Running _start took 0.00s
+Interface start took 0.32s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
+Resetting cache.
+Early init took 3748.80s
+Loading error handling took 0.03s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.01s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.07s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.34s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.32s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.01s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s
+Resetting cache.
+Early init took 3781.49s
+Loading error handling took 0.03s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.03s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.33s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.02s
+Save screen analysis took 0.02s
+Prepare screens took 0.08s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.33s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s
+Resetting cache.
+Early init took 4062.11s
+Loading error handling took 0.02s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.06s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.09s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.41s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.02s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.00s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.32s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Resetting cache.
+Early init took 4112.38s
+Loading error handling took 0.02s
+Loading script took 0.18s
+Loading save slot metadata took 0.03s
+Loading persistent took 0.00s
+Running init code took 0.04s
+Loading analysis data took 0.02s
+Analyze and compile ATL took 0.00s
+Reloading save slot metadata took 0.03s
+Index archives took 0.00s
+Backing up script files to 'C:\\Users\\Windows 10\\AppData\\Roaming/RenPy/backups\\history.prog.lang-vn_game':
+Dump and make backups took 0.08s
+Cleaning cache took 0.00s
+Making clean stores took 0.00s
+Initial gc took 0.07s
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 0.34s
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.00s
+Analyze screens took 0.01s
+Save screen analysis took 0.02s
+Prepare screens took 0.07s
+Save pyanalysis. took 0.02s
+Save bytecode. took 0.02s
+Running _start took 0.00s
+Interface start took 0.35s
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1920, 1080)
+swap interval: 1 frames
+Windowed mode.
+Vendor: "b'NVIDIA Corporation'"
+Renderer: b'NVIDIA GeForce GTX 1660 Ti/PCIe/SSE2'
+Version: b'4.6.0 NVIDIA 560.94'
+Display Info: None
+Screen sizes: virtual=(1920, 1080) physical=(1036, 583) drawable=(1036, 583)
+Maximum texture size: 4096x4096
+Cleaning stores took 0.00s
+Init translation took 0.00s
+Build styles took 0.00s
+Load screen analysis took 0.03s
+Analyze screens took 0.00s
+Prepare screens took 0.00s
+Running _start took 0.00s

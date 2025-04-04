@@ -2,9 +2,7 @@
 errors listed below, and try again.
 
 
-File "game/chapters/chapter3.rpy", line 55: ATL statement contains two expressions in a row; is one of them a misspelled property? If not, separate them with pass.
-    xpos 0 ease 2
-                 ^
+File "game/script.rpy", line 30: Indentation mismatch.
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Fri Apr  4 22:08:10 2025
+Sat Apr  5 00:07:04 2025

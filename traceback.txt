@@ -1,52 +1,100 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
-Compiling ATL code at game/chapters/chapter2.rpy:40
-  File "game/script.rpy", line 36, in script call
-    call father_of_computer
-  File "game/chapters/chapter2.rpy", line 39, in script
-    show elek_think at left:
-  File "game/chapters/chapter2.rpy", line 40, in <module>
-    dim_char    # dimming
-NameError: name 'dim_char' is not defined
+While running game code:
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "game/script.rpy", line 36, in script call
-    call father_of_computer
-  File "game/chapters/chapter2.rpy", line 39, in script
-    show elek_think at left:
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1124, in execute
-    show_imspec(self.imspec, atl=getattr(self, "atl", None))
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1087, in show_imspec
-    renpy.config.show(name,
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\displayexports.py", line 503, in show
-    sls.add(layer, img, key, zorder, behind, at_list=at_list, name=name, atl=atl, default_transform=default_transform, transient=transient)
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\scenelists.py", line 477, in add
-    thing.visit_all(lambda d : None)
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 424, in visit_all
-    for d in self.visit():
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\atl.py", line 816, in visit
-    block = self.compile()
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\atl.py", line 723, in compile
-    block = self.atl.compile(self.context)
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\atl.py", line 925, in compile
-    statements = [ i.compile(ctx) for i in self.statements ]
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\atl.py", line 925, in <listcomp>
-    statements = [ i.compile(ctx) for i in self.statements ]
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\atl.py", line 1232, in compile
-    child = ctx.eval(expr)
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\atl.py", line 387, in eval
-    return renpy.python.py_eval(expr, locals=self.context)
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1218, in py_eval
-    return py_eval_bytecode(code, globals, locals)
-  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1211, in py_eval_bytecode
-    return eval(bytecode, globals, locals)
-  File "game/chapters/chapter2.rpy", line 40, in <module>
-    dim_char    # dimming
-NameError: name 'dim_char' is not defined
+  File "game/script.rpy", line 96, in script call
+    call end_game
+  File "game/script.rpy", line 151, in script
+    call screen credits_screen
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1987, in execute
+    self.call("execute")
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\exports\statementexports.py", line 345, in call_screen
+    rv = renpy.ui.interact(mouse="screen", type="screen", roll_forward=roll_forward)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in interact_core
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\displayable.py", line 434, in visit_all
+    d.visit_all(callback, seen)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 480, in visit_all
+    callback(self)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\core.py", line 2748, in <lambda>
+    root_widget.visit_all(lambda d : d.per_interact())
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 491, in per_interact
+    self.update()
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\display\screen.py", line 700, in update
+    self.screen.function(**self.scope)
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 38, in execute
+    screen credits_screen():
+  File "game/script.rpy", line 41, in execute
+    frame:
+  File "game/script.rpy", line 46, in execute
+    viewport:
+  File "game/script.rpy", line 53, in execute
+    vbox:
+  File "game/script.rpy", line 58, in execute
+    for line in credits_text:
+  File "game/script.rpy", line 59, in execute
+    text line.strip() size 28 color "#FFFFFF" xalign 0.5
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2079, in __init__
+    self.set_text(text, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\text\text.py", line 2216, in set_text
+    i, did_sub = renpy.substitutions.substitute(i, scope, substitute) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 86, in interpolate
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1153, in py_compile
+    raise e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1090, in py_compile
+    raise orig_e
+  File "C:\Users\Windows 10\Downloads\renpy-8.3.7-sdk\renpy\python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: unexpected EOF while parsing (<none>, line 1)
 
 Windows-10-10.0.19045 AMD64
 Ren'Py 8.3.7.25031702
 HistoryPL 1.0
-Sat Mar 22 00:40:50 2025
+Sat Apr  5 01:07:09 2025
