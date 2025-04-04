@@ -1,3 +1,4 @@
+# Gen exclude
 .idea/
 .vscode
 /miscellaneous/
