@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/chapters/chapter2.rpy", line 225: end of line expected.
-    hide elek_think:
-                   ^
+File "game/screens.rpy", line 209: vbar expects a non-empty block.
+    vbar value YScrollValue("viewport"): 
+                                         ^
 
-Ren'Py Version: Ren'Py 8.3.7.25031702
-Sat Mar 22 02:58:53 2025
+Ren'Py Version: Ren'Py 8.3.6.25022803
+Fri Apr  4 23:09:38 2025
