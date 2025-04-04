@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/screens.rpy", line 209: vbar expects a non-empty block.
-    vbar value YScrollValue("viewport"): 
-                                         ^
+File "game/chapters/chapter3.rpy", line 55: ATL statement contains two expressions in a row; is one of them a misspelled property? If not, separate them with pass.
+    xpos 0 ease 2
+                 ^
 
-Ren'Py Version: Ren'Py 8.3.6.25022803
-Fri Apr  4 23:09:38 2025
+Ren'Py Version: Ren'Py 8.3.7.25031702
+Fri Apr  4 22:08:10 2025
