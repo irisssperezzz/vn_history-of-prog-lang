@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/chapters/chapter2.rpy", line 225: end of line expected.
-    hide elek_think:
-                   ^
+File "game/chapters/chapter3.rpy", line 55: ATL statement contains two expressions in a row; is one of them a misspelled property? If not, separate them with pass.
+    xpos 0 ease 2
+                 ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Sat Mar 22 02:58:53 2025
+Fri Apr  4 22:08:10 2025
