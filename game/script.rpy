@@ -4,6 +4,7 @@
 
 init:
     image black = Solid((0, 0, 0, 255))
+    image white = Solid("#ffffff")
     image elek = Transform("Elek_idle.png", zoom = 0.27)
     image elek_nervous = Transform("Elek_nervous.png", zoom = 0.27)
     image elek_think = Transform("Elek_think.png", zoom = 0.27) 
@@ -36,6 +37,8 @@ label start:
     call first_computation
     call father_of_computer
     call first_programmer
+    call birth_of_modern
+    call today_landscape
 
     scene black
     with fade
@@ -46,13 +49,7 @@ label start:
 
     pause 2.0  
 
-    return  # Go back to the main menu 
-
-    #this part skipped in demo phase
-    call birth_of_modern
-    call today_landscape
-
-    return
+    return  # Go back to the main menu
 
 
 label transition_chap1:

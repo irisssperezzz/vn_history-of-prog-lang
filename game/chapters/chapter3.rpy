@@ -1,6 +1,6 @@
-image li = Transform("chapter3/library.png", zoom=1.0)
-image analytical_engine = Transform("chapter3/analytical_engine.png")
-image lovelace = Transform("chapter3/adalovelace.png", ypos=1.67)
+image li = "chapter3/library.png"
+image analytical_engine = "chapter2/analytical_engine.png"
+image lovelace = "chapter3/ada_lovelace.png"
 
 label first_programmer:
 
@@ -10,13 +10,13 @@ label first_programmer:
 
     show lovelace at right
 
-    "Wait..."
+    ada_love "Wait..."
 
-    "The Analytical Engine is not just a calculator!"
+    ada_love "The Analytical Engine is not just a calculator!"
 
-    "It can create music, weave patterns, and process ideas!"
+    ada_love "It can create music, weave patterns, and process ideas!"
 
-    "I must inquire Charles Babbage"
+    ada_love "I must inquire Charles Babbage"
 
     hide lovelace with fade
 
@@ -25,14 +25,17 @@ label first_programmer:
         ease 2 xpos 0 alpha 1.0
 
     gdansk "huh? Babbage?"
+
     hide elek_think
-    hide li with fade 
+
+    hide li with fade
     
     scene analytical_engine
 
     show lovelace at right
 
-    show c_bab at left
+    show c_bab:
+        xzoom -1
 
     babbage "Oh, good day my dear friend."
 

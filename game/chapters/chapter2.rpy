@@ -1,10 +1,7 @@
-image analytical_eng = Transform("chapter2/analytical_engine.png", zoom=2.0)
-image jac_loom = Transform("chapter2/jacquardloom.png", zoom=2.0)
-
-image blueprint = Transform("chapter2/charlesblueprint.png", zoom=0.8)
-
-image c_bab = Transform("chapter2/charlesbabbage.png", zoom=1.6)
-image jac = Transform("chapter2/josephmariejacquard.png", zoom=0.7)
+image analytical_eng = "chapter2/analytical_engine.png"
+image jac_loom = "chapter2/jacquard_loom.png"
+image c_bab = "chapter2/charles_babbage.png"
+image jac = "chapter2/joseph_marie_jacquard.png"
 
 label father_of_computer:
 
