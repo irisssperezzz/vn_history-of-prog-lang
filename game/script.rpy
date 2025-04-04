@@ -10,9 +10,27 @@ init:
     image elek_think = Transform("Elek_think.png", zoom = 0.27) 
     image elek_happy = Transform("Elek_happy.png", zoom = 0.27)
 
+init python:
+    KP = 0  #knowledge points. Obtaining it would cause different outputs in the story
+    #animation when user gets KP
+transform kp_animation:
+    ease 0.2 zoom 1.5  # Briefly grow in size
+    ease 0.2 zoom 1.0  # Return to normal
+
+
+screen knowledge_display():
+    frame:
+        xpos 10 ypos 10
+        padding (10, 5)
+        background "#000000AA"  # Semi-transparent black box
+
+        text "KP: [KP]" id "kp_text" color "#FFD700" size 70
+
 label start:
 
     play music bgmusic
+
+    show screen knowledge_display  # Show KP display at the start of the game
 
     show elek at left with fade:
         linear 1.0 alpha 0.5
@@ -38,6 +56,11 @@ label start:
     call father_of_computer
     call first_programmer
     call birth_of_modern
+
+    call end_game
+    #to end
+    return 
+
     call today_landscape
 
     scene black
@@ -82,6 +105,17 @@ label transition_chap4:
     show text "Mid 20th\nCentury" with Pause(1.5)
     scene black with dissolve
 
+    return
+
+# credits
+label end_game:
+    scene black
+    with fade
+
+    "To be continuted..."
+    "Thank you for playing!"
+    
+    
     return
 
 label transition_chap5:

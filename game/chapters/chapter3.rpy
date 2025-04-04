@@ -115,6 +115,10 @@ label question4:
             with dissolve
             gdansk "Isn't it hard and tedious to describe the use of the Analytical Engine?"
             ada_love "That's correct! Writing it was no easy task."
+            $ KP += 1 #receive KP
+            $ renpy.restart_interaction()  # Refresh the UI so animation plays
+            "inspired by the words of the lady, Elek seemed to be stuck in a thought, recalling the books he had read and beginning to see patterns in between numbers and texts..."
+            "Through this realization, Elek wished that he could put this idea into good use in the future"
         "Truly, a masterpiece it is!":
             show elek_happy:
                 linear 1 alpha 1
